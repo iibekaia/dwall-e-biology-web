@@ -1,0 +1,801 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 17259,
+      "bufferView": 0,
+      "byteOffset": 0
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 8334,
+      "bufferView": 0,
+      "byteOffset": 34520
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 3291,
+      "bufferView": 0,
+      "byteOffset": 51188
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 5544,
+      "bufferView": 0,
+      "byteOffset": 57772
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 3612,
+      "bufferView": 0,
+      "byteOffset": 68860
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 19914,
+      "bufferView": 0,
+      "byteOffset": 76084
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 11328,
+      "bufferView": 0,
+      "byteOffset": 115912
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 4080,
+      "bufferView": 0,
+      "byteOffset": 138568
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 2838,
+      "bufferView": 0,
+      "byteOffset": 146728
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 39789,
+      "bufferView": 0,
+      "byteOffset": 152404
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 4449,
+      "bufferView": 0,
+      "byteOffset": 231984
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 39810,
+      "bufferView": 0,
+      "byteOffset": 240884
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 3812,
+      "max": [28747, 32767, 28543],
+      "min": [-28747, -32767, -28543],
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 3812,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 1648,
+      "max": [27931, 32767, 28919],
+      "min": [-27931, -32767, -28919],
+      "normalized": true,
+      "bufferView": 2,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 1648,
+      "normalized": true,
+      "bufferView": 2,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 943,
+      "max": [27663, 32767, 27171],
+      "min": [-27663, -32767, -27171],
+      "normalized": true,
+      "bufferView": 3,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 943,
+      "normalized": true,
+      "bufferView": 3,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 1101,
+      "max": [30219, 32767, 28663],
+      "min": [-30219, -32767, -28663],
+      "normalized": true,
+      "bufferView": 4,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 1101,
+      "normalized": true,
+      "bufferView": 4,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 797,
+      "max": [30151, 32767, 30039],
+      "min": [-30151, -32767, -30039],
+      "normalized": true,
+      "bufferView": 5,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 797,
+      "normalized": true,
+      "bufferView": 5,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 3646,
+      "max": [20214, 32767, 20550],
+      "min": [-20214, -32767, -20550],
+      "normalized": true,
+      "bufferView": 6,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 3646,
+      "normalized": true,
+      "bufferView": 6,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 3257,
+      "max": [19778, 32767, 20138],
+      "min": [-19778, -32767, -20138],
+      "normalized": true,
+      "bufferView": 7,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 3257,
+      "normalized": true,
+      "bufferView": 7,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 753,
+      "max": [32171, 18686, 32767],
+      "min": [-32171, -18686, -32767],
+      "normalized": true,
+      "bufferView": 8,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 753,
+      "normalized": true,
+      "bufferView": 8,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 494,
+      "max": [27587, 32767, 27535],
+      "min": [-27587, -32767, -27535],
+      "normalized": true,
+      "bufferView": 9,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 494,
+      "normalized": true,
+      "bufferView": 9,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 494,
+      "normalized": true,
+      "bufferView": 9,
+      "byteOffset": 16
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 7735,
+      "max": [28855, 32767, 28571],
+      "min": [-28855, -32767, -28571],
+      "normalized": true,
+      "bufferView": 10,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 7735,
+      "normalized": true,
+      "bufferView": 10,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 981,
+      "max": [26919, 32767, 27327],
+      "min": [-26919, -32767, -27327],
+      "normalized": true,
+      "bufferView": 11,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 981,
+      "normalized": true,
+      "bufferView": 11,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 10265,
+      "max": [28115, 32767, 27619],
+      "min": [-28115, -32767, -27619],
+      "normalized": true,
+      "bufferView": 12,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 10265,
+      "normalized": true,
+      "bufferView": 12,
+      "byteOffset": 8
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 320504,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 320504,
+      "byteLength": 60992,
+      "byteStride": 16,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 381496,
+      "byteLength": 26368,
+      "byteStride": 16,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 407864,
+      "byteLength": 15088,
+      "byteStride": 16,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 422952,
+      "byteLength": 17616,
+      "byteStride": 16,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 440568,
+      "byteLength": 12752,
+      "byteStride": 16,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 453320,
+      "byteLength": 58336,
+      "byteStride": 16,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 511656,
+      "byteLength": 52112,
+      "byteStride": 16,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 563768,
+      "byteLength": 12048,
+      "byteStride": 16,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 575816,
+      "byteLength": 9880,
+      "byteStride": 20,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 585696,
+      "byteLength": 123760,
+      "byteStride": 16,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 709456,
+      "byteLength": 15696,
+      "byteStride": 16,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 725152,
+      "byteLength": 164240,
+      "byteStride": 16,
+      "target": 34962
+    }
+  ],
+  "samplers": [
+    {
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "name": "Membrane_ECM1.001",
+      "mimeType": "image/webp",
+      "uri": "virus-1.webp"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "virus.bin",
+      "byteLength": 889392
+    }
+  ],
+  "materials": [
+    {
+      "name": "Actin1.001",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.32314333319664, 0.1119324341416359, 0.32314333319664, 1],
+        "roughnessFactor": 0.800000011920929,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "GAPDH1.001",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.22322800755500793, 0.08865560591220856, 0.2541521489620209, 1],
+        "roughnessFactor": 0.800000011920929,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "HSPA9.001",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.12743771076202393, 0.10224173218011856, 0.14702732861042023, 1],
+        "roughnessFactor": 0.800000011920929,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "NS3.001",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.09530751407146454, 0.03954624384641647, 0.10702312737703323, 1],
+        "roughnessFactor": 0.800000011920929,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "RhoA1.001",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.1746475100517273, 0.07421360164880753, 0.19806936383247375, 1],
+        "roughnessFactor": 0.800000011920929,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "Virion_Reduced1.001",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.955920934677124, 0.7090730667114258, 0.4418473243713379, 1],
+        "roughnessFactor": 0.800000011920929,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "RNA1.001",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.3915725648403168, 0.05612850934267044, 0.020288560539484024, 1],
+        "roughnessFactor": 0.800000011920929,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "RNAPolymerase1.001",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.9473065733909607, 0.25818297266960144, 0.10224173218011856, 1],
+        "roughnessFactor": 0.800000011920929,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "Membrane_ECM1.001",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "roughnessFactor": 0.800000011920929,
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        }
+      }
+    },
+    {
+      "name": "Hemagglutinin1.001",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.8227860927581787, 0.04666510224342346, 0.052860673516988754, 1],
+        "roughnessFactor": 0.800000011920929,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "M4.001",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.043735045939683914, 0.2788943350315094, 0.7379107475280762, 1],
+        "roughnessFactor": 0.800000011920929,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "Neuraminidase1.001",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.9473065733909607, 0.6583749651908875, 0.0003035269910469651, 1],
+        "roughnessFactor": 0.800000011920929,
+        "metallicFactor": 0
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Actin",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 12,
+            "NORMAL": 13
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    },
+    {
+      "name": "GAPDH",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 14,
+            "NORMAL": 15
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 1
+        }
+      ]
+    },
+    {
+      "name": "HSPA8",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 16,
+            "NORMAL": 17
+          },
+          "mode": 4,
+          "material": 2,
+          "indices": 2
+        }
+      ]
+    },
+    {
+      "name": "NS2",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 18,
+            "NORMAL": 19
+          },
+          "mode": 4,
+          "material": 3,
+          "indices": 3
+        }
+      ]
+    },
+    {
+      "name": "RhoA",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 20,
+            "NORMAL": 21
+          },
+          "mode": 4,
+          "material": 4,
+          "indices": 4
+        }
+      ]
+    },
+    {
+      "name": "Nucleoprotein",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 22,
+            "NORMAL": 23
+          },
+          "mode": 4,
+          "material": 5,
+          "indices": 5
+        }
+      ]
+    },
+    {
+      "name": "RNA",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 24,
+            "NORMAL": 25
+          },
+          "mode": 4,
+          "material": 6,
+          "indices": 6
+        }
+      ]
+    },
+    {
+      "name": "RNAPolymerase",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 26,
+            "NORMAL": 27
+          },
+          "mode": 4,
+          "material": 7,
+          "indices": 7
+        }
+      ]
+    },
+    {
+      "name": "Membrane_ECM",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 28,
+            "NORMAL": 29,
+            "TEXCOORD_0": 30
+          },
+          "mode": 4,
+          "material": 8,
+          "indices": 8
+        }
+      ]
+    },
+    {
+      "name": "Hemagglutinin",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 31,
+            "NORMAL": 32
+          },
+          "mode": 4,
+          "material": 9,
+          "indices": 9
+        }
+      ]
+    },
+    {
+      "name": "M3",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 33,
+            "NORMAL": 34
+          },
+          "mode": 4,
+          "material": 10,
+          "indices": 10
+        }
+      ]
+    },
+    {
+      "name": "Neuraminidase",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 35,
+            "NORMAL": 36
+          },
+          "mode": 4,
+          "material": 11,
+          "indices": 11
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Actin",
+      "translation": [-0.008688867092132568, -0.0016725212335586548, -0.01091146469116211],
+      "scale": [0.37657661736011505, 0.37657661736011505, 0.37657661736011505],
+      "mesh": 0
+    },
+    {
+      "name": "GAPDH",
+      "translation": [0.006343454122543335, -0.00889703631401062, -0.018834054470062256],
+      "scale": [0.3599189817905426, 0.3599189817905426, 0.3599189817905426],
+      "mesh": 1
+    },
+    {
+      "name": "HSPA8",
+      "translation": [-0.02106267213821411, -0.004310205578804016, -0.0010501444339752197],
+      "scale": [0.3741074949502945, 0.3741074949502945, 0.3741074949502945],
+      "mesh": 2
+    },
+    {
+      "name": "NS2",
+      "translation": [0.0008326023817062378, -0.011685743927955627, -0.03193435072898865],
+      "scale": [0.3388187140226364, 0.3388187140226364, 0.3388187140226364],
+      "mesh": 3
+    },
+    {
+      "name": "RhoA",
+      "translation": [0.001035436987876892, -0.0021937787532806396, 0.0002269148826599121],
+      "scale": [0.346539705991745, 0.346539705991745, 0.346539705991745],
+      "mesh": 4
+    },
+    {
+      "name": "Nucleoprotein",
+      "translation": [0.013450190424919128, 0.008130595088005066, 0.019005373120307922],
+      "scale": [0.3416638523340225, 0.3416638523340225, 0.3416638523340225],
+      "mesh": 5
+    },
+    {
+      "name": "RNA",
+      "translation": [0.014616578817367554, -0.00197814404964447, 0.021360576152801514],
+      "scale": [0.33213426172733307, 0.33213426172733307, 0.33213426172733307],
+      "mesh": 6
+    },
+    {
+      "name": "RNAPolymerase",
+      "translation": [0.020858794450759888, 0.2774807810783386, 0.04079083353281021],
+      "scale": [0.1865454539656639, 0.1865454539656639, 0.1865454539656639],
+      "mesh": 7
+    },
+    {
+      "name": "Membrane_ECM",
+      "translation": [-0.0004916638135910034, 0.004560455679893494, 0.0063899606466293335],
+      "scale": [0.4233364313840866, 0.4233364313840866, 0.4233364313840866],
+      "mesh": 8
+    },
+    {
+      "name": "Hemagglutinin",
+      "translation": [0.0005089789628982544, 0.000028192996978759766, 0],
+      "scale": [0.49997180700302124, 0.49997180700302124, 0.49997180700302124],
+      "mesh": 9
+    },
+    {
+      "name": "M3",
+      "translation": [-0.00921514630317688, 0.004499673843383789, 0.009859398007392883],
+      "scale": [0.424114853143692, 0.424114853143692, 0.424114853143692],
+      "mesh": 10
+    },
+    {
+      "name": "Neuraminidase",
+      "translation": [0.002326071262359619, 0.007425293326377869, -0.004518002271652222],
+      "scale": [0.46889130771160126, 0.46889130771160126, 0.46889130771160126],
+      "mesh": 11
+    }
+  ],
+  "scenes": [
+    {
+      "nodes": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    }
+  ],
+  "extensionsUsed": ["EXT_texture_webp", "KHR_mesh_quantization"],
+  "extensionsRequired": ["EXT_texture_webp", "KHR_mesh_quantization"]
+}

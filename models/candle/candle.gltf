@@ -1,0 +1,303 @@
+{
+  "asset": {
+    "version": "2.0",
+    "copyright": "CC0, Poly Haven: Brass Candleholders"
+  },
+  "extensionsUsed": ["KHR_materials_unlit"],
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [0, 1, 2]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "holder",
+      "mesh": 0
+    },
+    {
+      "name": "candle",
+      "mesh": 1
+    },
+    {
+      "name": "flame",
+      "mesh": 2,
+      "translation": [0, 0.3409, 0]
+    }
+  ],
+  "meshes": [
+    {
+      "name": "holder",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 3,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "candle",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 4,
+            "NORMAL": 5,
+            "TEXCOORD_0": 6
+          },
+          "indices": 7,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "flame",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 8,
+            "NORMAL": 9,
+            "TEXCOORD_0": 10
+          },
+          "indices": 11,
+          "material": 1
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "brass-and-wax",
+      "doubleSided": true,
+      "normalTexture": {
+        "index": 1
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      }
+    },
+    {
+      "name": "flame",
+      "doubleSided": true,
+      "alphaMode": "BLEND",
+      "extensions": {
+        "KHR_materials_unlit": {}
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 3
+        },
+        "metallicFactor": 0
+      }
+    }
+  ],
+  "textures": [
+    {
+      "source": 0,
+      "sampler": 0
+    },
+    {
+      "source": 1,
+      "sampler": 0
+    },
+    {
+      "source": 2,
+      "sampler": 0
+    },
+    {
+      "source": 3,
+      "sampler": 0
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 33071,
+      "wrapT": 33071
+    }
+  ],
+  "images": [
+    {
+      "uri": "diffuse.jpg"
+    },
+    {
+      "uri": "normal.jpg"
+    },
+    {
+      "uri": "arm.jpg"
+    },
+    {
+      "uri": "flame.png"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "candle.bin",
+      "byteLength": 70612
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 18552,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 18552,
+      "byteLength": 18552,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 37104,
+      "byteLength": 12368,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 49472,
+      "byteLength": 12528,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 62000,
+      "byteLength": 2556,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 64556,
+      "byteLength": 2556,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 67112,
+      "byteLength": 1704,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 68816,
+      "byteLength": 1656,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 70472,
+      "byteLength": 48,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 70520,
+      "byteLength": 48,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 70568,
+      "byteLength": 32,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 70600,
+      "byteLength": 12,
+      "target": 34963
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 1546,
+      "type": "VEC3",
+      "min": [-0.0487031415104866, 0.00041017401963472366, -0.0487031415104866],
+      "max": [0.0487031415104866, 0.20037132501602173, 0.0487031415104866]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 1546,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 1546,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 6264,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 213,
+      "type": "VEC3",
+      "min": [-0.009744001552462578, 0.1993129402399063, -0.010183088481426239],
+      "max": [0.00962711963802576, 0.34832286834716797, 0.009248120710253716]
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 213,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 213,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 828,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5126,
+      "count": 4,
+      "type": "VEC3",
+      "min": [-0.005036833230406046, 0, 0],
+      "max": [0.005036833230406046, 0.026863111183047295, 0]
+    },
+    {
+      "bufferView": 9,
+      "componentType": 5126,
+      "count": 4,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 10,
+      "componentType": 5126,
+      "count": 4,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 11,
+      "componentType": 5123,
+      "count": 6,
+      "type": "SCALAR"
+    }
+  ]
+}

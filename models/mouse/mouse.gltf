@@ -1,0 +1,269 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 13671,
+      "bufferView": 0,
+      "byteOffset": 0
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 774,
+      "bufferView": 0,
+      "byteOffset": 27344
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 45456,
+      "bufferView": 0,
+      "byteOffset": 28892
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 2719,
+      "max": [32767, 9825, 7144],
+      "min": [-32767, -9825, -7144],
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 2719,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 2719,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 16
+    },
+    {
+      "type": "VEC4",
+      "componentType": 5121,
+      "count": 2719,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 20
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 148,
+      "max": [6164, 5928, 32767],
+      "min": [-6164, -5928, -32767],
+      "normalized": true,
+      "bufferView": 2,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 148,
+      "normalized": true,
+      "bufferView": 2,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC4",
+      "componentType": 5121,
+      "count": 148,
+      "normalized": true,
+      "bufferView": 2,
+      "byteOffset": 16
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 8223,
+      "max": [9369, 9557, 32767],
+      "min": [-9369, -9557, -32767],
+      "normalized": true,
+      "bufferView": 3,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 8223,
+      "normalized": true,
+      "bufferView": 3,
+      "byteOffset": 8
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 119804,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 119804,
+      "byteLength": 65256,
+      "byteStride": 24,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 185060,
+      "byteLength": 2960,
+      "byteStride": 20,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 188020,
+      "byteLength": 131568,
+      "byteStride": 16,
+      "target": 34962
+    }
+  ],
+  "samplers": [
+    {
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "name": "skin",
+      "mimeType": "image/webp",
+      "uri": "mouse-1.webp"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "mouse.bin",
+      "byteLength": 319588
+    }
+  ],
+  "materials": [
+    {
+      "name": "skin",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        }
+      }
+    },
+    {
+      "name": "eyes",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.0061703, 0.0061703, 0.0061703, 1],
+        "roughnessFactor": 0.45,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "moustaches",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.6644494925604666, 0.6644494925604666, 0.6644494925604666, 1],
+        "roughnessFactor": 0.45,
+        "metallicFactor": 0
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Object_4",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 3,
+            "NORMAL": 4,
+            "TEXCOORD_0": 5,
+            "COLOR_0": 6
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    },
+    {
+      "name": "Object_5",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 7,
+            "NORMAL": 8,
+            "COLOR_0": 9
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 1
+        }
+      ]
+    },
+    {
+      "name": "Object_7",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 10,
+            "NORMAL": 11
+          },
+          "mode": 4,
+          "material": 2,
+          "indices": 2
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Object_4",
+      "translation": [0.39305342733860016, -0.00014787912368774414, 0.0002164393663406372],
+      "scale": [0.8885090202093124, 0.8885090202093124, 0.8885090202093124],
+      "mesh": 0
+    },
+    {
+      "name": "Object_5",
+      "translation": [-0.3363148123025894, 0.14921675622463226, 0.000026535242795944214],
+      "scale": [0.11299250647425652, 0.11299250647425652, 0.11299250647425652],
+      "mesh": 1
+    },
+    {
+      "name": "Object_7",
+      "translation": [-0.47003164887428284, 0.1298972088843584, 0.000004909932613372803],
+      "scale": [0.2319970354437828, 0.2319970354437828, 0.2319970354437828],
+      "mesh": 2
+    }
+  ],
+  "scenes": [
+    {
+      "nodes": [0, 1, 2]
+    }
+  ],
+  "extensionsUsed": ["EXT_texture_webp", "KHR_mesh_quantization"],
+  "extensionsRequired": ["EXT_texture_webp", "KHR_mesh_quantization"]
+}

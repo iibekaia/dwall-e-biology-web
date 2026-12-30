@@ -1,0 +1,157 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 127428,
+      "bufferView": 0,
+      "byteOffset": 0
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 50286,
+      "bufferView": 0,
+      "byteOffset": 254856
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 25103,
+      "max": [12821, 32767, 4572],
+      "min": [-12821, -32767, -4572],
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 25103,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 9904,
+      "max": [12453, 32767, 4508],
+      "min": [-12453, -32767, -4508],
+      "normalized": true,
+      "bufferView": 2,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 9904,
+      "normalized": true,
+      "bufferView": 2,
+      "byteOffset": 8
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 355428,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 355428,
+      "byteLength": 401648,
+      "byteStride": 16,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 757076,
+      "byteLength": 158464,
+      "byteStride": 16,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "vessels.bin",
+      "byteLength": 915540
+    }
+  ],
+  "materials": [
+    {
+      "name": "Artery",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.6, 0.03, 0.03, 1],
+        "roughnessFactor": 0.4,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "Vein",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [0.04, 0.09, 0.6, 1],
+        "roughnessFactor": 0.4,
+        "metallicFactor": 0
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Object_2",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 2,
+            "NORMAL": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    },
+    {
+      "name": "Object_153",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 4,
+            "NORMAL": 5
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 1
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Object_2",
+      "translation": [0.0015986710786819458, 0.0009842067956924438, -0.001242995262145996],
+      "scale": [0.4993885010480881, 0.4993885010480881, 0.4993885010480881],
+      "mesh": 0
+    },
+    {
+      "name": "Object_153",
+      "translation": [-0.00022526085376739502, 0.001069098711013794, -0.003271397203207016],
+      "scale": [0.500200480222702, 0.500200480222702, 0.500200480222702],
+      "mesh": 1
+    }
+  ],
+  "scenes": [
+    {
+      "nodes": [0, 1]
+    }
+  ],
+  "extensionsUsed": ["KHR_mesh_quantization"],
+  "extensionsRequired": ["KHR_mesh_quantization"]
+}

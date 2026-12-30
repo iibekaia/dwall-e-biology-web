@@ -1,0 +1,304 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 11178,
+      "bufferView": 0,
+      "byteOffset": 0
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 17448,
+      "bufferView": 0,
+      "byteOffset": 22356
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 11232,
+      "bufferView": 0,
+      "byteOffset": 57252
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 2142,
+      "max": [24354, 32767, 21834],
+      "min": [-24354, -32767, -21834],
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 2142,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 2142,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 16
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 3792,
+      "max": [32767, 30787, 29579],
+      "min": [-32767, -30787, -29579],
+      "normalized": true,
+      "bufferView": 2,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 3792,
+      "normalized": true,
+      "bufferView": 2,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 3792,
+      "normalized": true,
+      "bufferView": 2,
+      "byteOffset": 16
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 2250,
+      "max": [32767, 29731, 31591],
+      "min": [-32767, -29731, -31591],
+      "normalized": true,
+      "bufferView": 3,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 2250,
+      "normalized": true,
+      "bufferView": 3,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 2250,
+      "normalized": true,
+      "bufferView": 3,
+      "byteOffset": 16
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 79716,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 79716,
+      "byteLength": 42840,
+      "byteStride": 20,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 122556,
+      "byteLength": 75840,
+      "byteStride": 20,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 198396,
+      "byteLength": 45000,
+      "byteStride": 20,
+      "target": 34962
+    }
+  ],
+  "samplers": [
+    {
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "name": "Material__37",
+      "mimeType": "image/webp",
+      "uri": "heart-1.webp"
+    },
+    {
+      "name": "Material__12",
+      "mimeType": "image/webp",
+      "uri": "heart-2.webp"
+    },
+    {
+      "name": "Material__24",
+      "mimeType": "image/webp",
+      "uri": "heart-3.webp"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "heart.bin",
+      "byteLength": 243396
+    }
+  ],
+  "materials": [
+    {
+      "name": "Material__37",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "roughnessFactor": 0.5,
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        }
+      }
+    },
+    {
+      "name": "Material__12",
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "roughnessFactor": 0.5,
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 1
+        }
+      }
+    },
+    {
+      "name": "Material__24",
+      "alphaMode": "MASK",
+      "alphaCutoff": 0.5,
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "roughnessFactor": 0.5,
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 2
+        }
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Object_2",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 3,
+            "NORMAL": 4,
+            "TEXCOORD_0": 5
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    },
+    {
+      "name": "Object_3",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 6,
+            "NORMAL": 7,
+            "TEXCOORD_0": 8
+          },
+          "mode": 4,
+          "material": 1,
+          "indices": 1
+        }
+      ]
+    },
+    {
+      "name": "Object_5",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 9,
+            "NORMAL": 10,
+            "TEXCOORD_0": 11
+          },
+          "mode": 4,
+          "material": 2,
+          "indices": 2
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Object_2",
+      "translation": [0, 0, -0.0024808794260025024],
+      "scale": [0.5, 0.5, 0.5],
+      "mesh": 0
+    },
+    {
+      "name": "Object_3",
+      "translation": [0.07354068756103516, -0.20457139238715172, 0.0686916783452034],
+      "scale": [0.29575687646865845, 0.29575687646865845, 0.29575687646865845],
+      "mesh": 1
+    },
+    {
+      "name": "Object_5",
+      "translation": [0.07182203233242035, -0.20206067524850368, 0.05450192093849182],
+      "scale": [0.28857921063899994, 0.28857921063899994, 0.28857921063899994],
+      "mesh": 2
+    }
+  ],
+  "scenes": [
+    {
+      "nodes": [0, 1, 2]
+    }
+  ],
+  "extensionsUsed": ["EXT_texture_webp", "KHR_mesh_quantization"],
+  "extensionsRequired": ["EXT_texture_webp", "KHR_mesh_quantization"]
+}
